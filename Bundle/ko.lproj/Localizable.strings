@@ -1,0 +1,9 @@
+/* The keys are the English texts used in Sources/DictKit/App/Text.swift. */
+
+"Naver Dictionary" = "네이버사전";
+"About %@" = "%@에 관하여";
+"Preferences" = "환경설정";
+"Quit %@" = "%@ 종료";
+"Version %@" = "버전 %@";
+"Launch at login" = "로그인 시 자동으로 실행";
+"Waiting for approval in System Settings. Click to open it." = "시스템 설정에서 승인을 기다리고 있습니다. 클릭하면 설정이 열립니다.";
