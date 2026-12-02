@@ -48,3 +48,7 @@ Tools/                앱 번들 조립, 디스크 이미지, 아이콘 생성 �
 - 앱 이름·버전·번들 ID·저작권 문구는 `Bundle/Info.plist`에 있습니다.
 - 한국어 문구는 `Bundle/ko.lproj/Localizable.strings`에 있고, 영어 문구가 키를 겸합니다.
 - 아이콘은 `Tools/draw-icon.swift`가 도형으로 그립니다. 고친 뒤 `make icon`으로 다시 만듭니다.
+
+## 라이선스
+
+[MIT 라이선스](LICENSE)로 배포합니다.
